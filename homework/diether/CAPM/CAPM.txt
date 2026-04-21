@@ -1,0 +1,27 @@
+1)
+Based on the assumtion listed the value weight market portfolio is on the efficeny frontier. The most important assumtion is the everyone is in complete agreement about how things are priced. Essentially beacuse everyone agrees and everyone can trade the risk free asset at infientley small points then supply has to = demand. Thus the Market portfolio will rest at the interection of all risky assets and the Tangecy portfolio. If it didn't supply would not = demand. (what people are willing to risk on averge would not match their appatite for returns)
+
+
+2)
+a)
+I don't agree with that the CAPM holds with the given assumtions. We are missing a key assumtion that everyone agrees on expected retuns and risk. For example you may think spam will sell a lot because you are buying a lot more because wrestle mania is just around the corner which changes your cov. I however might expected and assume no relationship between TKO and HORMEL. This would mean that we deriving and maximizing our respected eqautions we would not get the same answers thus placing our effiecnt frontiers in diffrent locations.
+
+b)
+Assuming the equation does infact hold, points would not be scattered rather they would be on the line: because the are expected returns, they are the value we put on them which would be determined by B. However, actual returns would be scattered across the line as to account for the variance, but over time would show correlation with the line.
+
+c)
+If we were to assume harmony and agreement, and that everyone can trade the riskfree asset, E(r_0e) would be the expected return of said risk free asset. They are riskless in the fact that their return is constant. It it were to exist all MVE portfolios would trade them just at different weights. 
+
+0 beta (no correlation)
+riskless to portfolio e
+
+d)
+Yes the two fund seperation thm allows us to conclude that if both e and j are MVE then their combination will be also, meaning that there exists that linear relationship between Beta and E(r)
+
+
+3)
+No, part 1 "the risk realtion (1) holds for all risky securities" does hold, but it does not extend to the risk free asset. Because the asset is risk free B = 0 which, if it were to hold would say the E(return of risk free) = E(r_0e) which is not necessarily true
+
+
+4)
+I do agree with the first statement, exluding all tobacco firms essentially makes it so that your Market portfolio is diffrent than everyone elses which change your derivation. I'm heasitant to agree with the last statement that his relationship can not be extended to any any securities and porfolios because I do think it would apply to other firms that had no covariance with other tabacco firms.

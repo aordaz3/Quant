@@ -9,7 +9,7 @@ This repository is organized around coursework-style quant exercises and study m
 - `homework/`
 - `inClass/`
 
-The `homework` folder contains subfolders for `boyer` and `diether`, while `inClass` contains `notes` and `worked_notebooks`. The repository is notebook-first, with Jupyter Notebook making up the entire detected language mix.
+The `homework` folder contains subfolders for `boyer` and `diether` which contain readings from textbooks, while `inClass` contains `notes` and `worked_notebooks`. The repository is notebook-first, with Jupyter Notebook making up the entire language mix.
 
 ## What is in the repo
 
@@ -49,8 +49,6 @@ Class notes and worked notebook exercises, including:
 
 ## Topics covered
 
-Based on the notebook and folder names, the repo appears to focus on:
-
 - portfolio construction
 - Python functions and workflow practice
 - distributions and probability ideas
@@ -78,9 +76,4 @@ jupyter notebook
 
 ## Notes
 
-- This repository does not currently show a package setup, requirements file, or automated test suite.
-- If you want a cleaner public-facing version, consider adding a short project description, installation steps, and a table of contents for the notebooks.
-
-## Repository purpose
-
-This project is best described as a learning workspace for basic quantitative finance using Python and stock-market data.
+This project is a learning workspace for basic quantitative finance using Python and stock-market data.

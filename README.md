@@ -1,6 +1,6 @@
 # Quant
 
-A collection of Jupyter notebooks and notes for learning basic quantitative finance concepts with stock data.
+A collection of Jupyter notebooks and notes for learning basic quantitative finance concepts with stock data. Replication of Campell et. al *Have Individual Stocks Become More Volatile? An Empirical Exploration of Idiosyncratic Risk*
 
 ## Overview
 
@@ -8,6 +8,7 @@ This repository is organized around coursework-style quant exercises and study m
 
 - `homework/`
 - `inClass/`
+- Finance Final Paper.pdf
 
 The `homework` folder contains subfolders for `boyer` and `diether` which contain readings from textbooks, while `inClass` contains `notes` and `worked_notebooks`. The repository is notebook-first, with Jupyter Notebook making up the entire language mix.
 

@@ -1,9 +1,0 @@
-1. Suppose we add a volatility factor to our linear factor model in equation (2.2). This
-factor is a measure of aggregate stock market volatility in the US. When stock volatility
-is high, the factor is high. The price of volatility risk is given by λ3. If volatility risk
-is priced, should we expect λ3 to be positive or negative? Why?
-
-
-λ3 should be negative. When volatitily is high, we are in "bad-times" 
-and because the factor is high during these times, this factor hedges against bad times
-this changes the sign of λ3 to negative.

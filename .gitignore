@@ -1,2 +1,3 @@
-homework/momentum/06-mstk_62-24.csv
-homework/momentum/06-mstk_62-24.csv
+# Local notebook and operating-system artifacts
+.DS_Store
+**/.ipynb_checkpoints/
